@@ -1,0 +1,12 @@
+och\quaternionekf.o: ..\IMU\QuaternionEKF.c
+och\quaternionekf.o: ..\IMU\QuaternionEKF.h
+och\quaternionekf.o: ..\IMU\kalman_filter.h
+och\quaternionekf.o: ..\IMU\arm_math.h
+och\quaternionekf.o: ../Drivers/CMSIS/Include/core_cm7.h
+och\quaternionekf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+och\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_version.h
+och\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+och\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+och\quaternionekf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+och\quaternionekf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+och\quaternionekf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h

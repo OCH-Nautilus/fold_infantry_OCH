@@ -1,0 +1,11 @@
+och\kalman_filter.o: ..\IMU\kalman_filter.c
+och\kalman_filter.o: ..\IMU\kalman_filter.h
+och\kalman_filter.o: ..\IMU\arm_math.h
+och\kalman_filter.o: ../Drivers/CMSIS/Include/core_cm7.h
+och\kalman_filter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+och\kalman_filter.o: ../Drivers/CMSIS/Include/cmsis_version.h
+och\kalman_filter.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+och\kalman_filter.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+och\kalman_filter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+och\kalman_filter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+och\kalman_filter.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
